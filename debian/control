@@ -1,6 +1,5 @@
 Source: python-debianbts
 Section: python
-Priority: optional
 Maintainer: Bastian Venthur <venthur@debian.org>
 Build-Depends:
     debhelper-compat (= 13),
